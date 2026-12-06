@@ -1,6 +1,6 @@
-# Vara Performance
+# Verve Fitness
 
-Monorepo for Vara Performance applications.
+Monorepo for Verve Fitness applications.
 
 ## Structure
 
