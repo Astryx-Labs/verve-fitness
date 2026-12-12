@@ -1,7 +1,7 @@
 # Bun end to end: bun install and vite build on the Bun dev image, served by a
 # small Bun static server (server.ts, replacing nginx) on distroless Bun.
-ARG BUN_DEV_IMAGE=ghcr.io/worlddrknss/debian-fipsbase-bun:1.4.2-pqc-dev
-ARG BUN_IMAGE=ghcr.io/worlddrknss/debian-fipsbase-bun:1.4.2-pqc
+ARG BUN_DEV_IMAGE=ghcr.io/astryx-labs/debian-fipsbase-bun:latest-dev
+ARG BUN_IMAGE=ghcr.io/astryx-labs/debian-fipsbase-bun:latest
 
 FROM ${BUN_DEV_IMAGE} AS build
 WORKDIR /app

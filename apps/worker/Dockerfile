@@ -1,7 +1,7 @@
 # Bun end to end: bun install and build on the Bun dev image, run on distroless
 # Bun. Bun's own crypto (BoringSSL) is not FIPS validated.
-ARG BUN_DEV_IMAGE=ghcr.io/worlddrknss/debian-fipsbase-bun:1.4.2-pqc-dev
-ARG BUN_IMAGE=ghcr.io/worlddrknss/debian-fipsbase-bun:1.4.2-pqc
+ARG BUN_DEV_IMAGE=ghcr.io/astryx-labs/debian-fipsbase-bun:latest-dev
+ARG BUN_IMAGE=ghcr.io/astryx-labs/debian-fipsbase-bun:latest
 
 # Workspace manifests and the lockfile only, so installs cache until they change.
 FROM ${BUN_DEV_IMAGE} AS manifests
